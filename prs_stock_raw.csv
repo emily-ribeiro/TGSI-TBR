@@ -1,0 +1,677 @@
+base,numero,titulo,criado_em,estado,url
+17.0,304428,[FIX] stock: keep moves unpicked on discarded wizard,2026-11-20,open,https://github.com/odoo/odoo/pull/304428
+17.0,298350,[FIX] stock: Fix operation-specific quantity column labels in stock picking report,2026-10-27,open,https://github.com/odoo/odoo/pull/298350
+17.0,300884,[FIX] stock: do not push a return out of a sublocation,2026-11-05,open,https://github.com/odoo/odoo/pull/300884
+17.0,290172,[FIX] stock: find push rule based on active companies,2026-09-23,open,https://github.com/odoo/odoo/pull/290172
+17.0,222454,[FIX] stock: fix forecast widget,2025-08-11,open,https://github.com/odoo/odoo/pull/222454
+17.0,276786,[FIX] stock: prevent QWeb SyntaxError on delivery report inheritance,2026-07-16,open,https://github.com/odoo/odoo/pull/276786
+17.0,229596,[FIX] stock: try a fix,2025-10-01,open,https://github.com/odoo/odoo/pull/229596
+17.0,283383,[FIX] stock: preserve origin links on receipt no-backorder cancel,2026-08-20,open,https://github.com/odoo/odoo/pull/283383
+17.0,140586,[FIX] stock: assign before increase,2023-10-31,open,https://github.com/odoo/odoo/pull/140586
+17.0,213925,[FIX] stock: correctly reconcile the OUTs with INs with the same group_id,2025-06-12,open,https://github.com/odoo/odoo/pull/213925
+17.0,210178,[FIX] stock: keep move receipt moves assigned,2025-05-15,open,https://github.com/odoo/odoo/pull/210178
+17.0,174961,[FIX] stock: enable studio on detail operation,2024-07-30,open,https://github.com/odoo/odoo/pull/174961
+17.0,231917,[FIX] stock: display correct qty_ordered on delivery slip,2025-10-16,open,https://github.com/odoo/odoo/pull/231917
+17.0,186899,[FIX] stock: handle domain starting with non-string,2024-11-12,open,https://github.com/odoo/odoo/pull/186899
+17.0,244903,[FIX] stock: rely on forecast availability for forecast report icon,2026-01-21,open,https://github.com/odoo/odoo/pull/244903
+17.0,206472,[FIX] stock: make lot readonly in stock picking form view,2025-04-17,open,https://github.com/odoo/odoo/pull/206472
+17.0,214938,[FIX] stock: prevent crash when confirmation template is removed before validate,2025-06-19,open,https://github.com/odoo/odoo/pull/214938
+17.0,211684,[FIX] stock: confusing log notes on pickings when editing done quantities,2025-05-26,open,https://github.com/odoo/odoo/pull/211684
+17.0,290704,[FIX] stock: keep in_date of returned lots,2026-09-28,closed,https://github.com/odoo/odoo/pull/290704
+17.0,205775,[FIX] stock: forecast graph color stock picking,2025-04-11,closed,https://github.com/odoo/odoo/pull/205775
+17.0,281015,[FIX] stock: ensure test behavior is consistent,2026-08-06,closed,https://github.com/odoo/odoo/pull/281015
+17.0,167926,[FIX] stock: impossible to search last count date,2024-06-04,closed,https://github.com/odoo/odoo/pull/167926
+17.0,231853,[FIX] stock: Quant balanced without serial number,2025-10-16,closed,https://github.com/odoo/odoo/pull/231853
+17.0,279781,[FIX] stock: guarantee procurement failure in orderpoint activity test,2026-07-31,closed,https://github.com/odoo/odoo/pull/279781
+17.0,276449,[FIX] stock: allow printing nested traceability reports,2026-07-15,closed,https://github.com/odoo/odoo/pull/276449
+17.0,252153,[FIX] stock: Forecast - reserved from sublocation,2026-03-05,closed,https://github.com/odoo/odoo/pull/252153
+17.0,278103,[FIX] stock: ensure test runs with a single date,2026-07-23,closed,https://github.com/odoo/odoo/pull/278103
+17.0,271848,[FIX] stock: prevent sequence reset after pos installation,2026-06-24,closed,https://github.com/odoo/odoo/pull/271848
+17.0,276774,[FIX] stock: convert the decrease between the move and line units,2026-07-16,closed,https://github.com/odoo/odoo/pull/276774
+17.0,272859,[FIX] stock: prevent forecast on tmpl without variant,2026-06-29,closed,https://github.com/odoo/odoo/pull/272859
+17.0,262069,[FIX] stock: fix returned qty when move UoM differs from product UoM,2026-04-29,closed,https://github.com/odoo/odoo/pull/262069
+17.0,269395,[FIX] stock: create_uid leak on orderpoint activity,2026-06-10,closed,https://github.com/odoo/odoo/pull/269395
+17.0,271440,[FIX] stock: avoid negative quants on packages upon reverting move line,2026-06-23,closed,https://github.com/odoo/odoo/pull/271440
+17.0,265217,[FIX] stock: prevent delivery without serial number,2026-05-19,closed,https://github.com/odoo/odoo/pull/265217
+17.0,263082,[FIX] stock: return wizard over-unreserves chained OUT moves,2026-05-06,closed,https://github.com/odoo/odoo/pull/263082
+17.0,240578,[FIX] stock: correctly compute forecast information,2025-12-18,closed,https://github.com/odoo/odoo/pull/240578
+17.0,257342,[FIX] stock: ensure reserved max packaged qty <= demand quantity,2026-04-02,closed,https://github.com/odoo/odoo/pull/257342
+17.0,257211,[FIX] stock: Quants_Visibility_With_Multi_Company_Receipt,2026-04-01,closed,https://github.com/odoo/odoo/pull/257211
+17.0,248826,[FIX] stock : Fix MemoryError in delivery propagation,2026-02-16,closed,https://github.com/odoo/odoo/pull/248826
+17.0,258026,[FIX] stock: auto-reserve outbound moves when stock arrives at child location,2026-04-08,closed,https://github.com/odoo/odoo/pull/258026
+17.0,251768,[FIX] stock: Prevent RuntimeError on Transit from sublocation,2026-03-03,closed,https://github.com/odoo/odoo/pull/251768
+17.0,187059,[FIX] stock: use reservation to increase move quantity,2024-11-13,closed,https://github.com/odoo/odoo/pull/187059
+17.0,249290,[FIX] stock: Improve error message on package consistency check,2026-02-18,closed,https://github.com/odoo/odoo/pull/249290
+17.0,250148,[FIX] stock: stock in transit from sublocation,2026-02-23,closed,https://github.com/odoo/odoo/pull/250148
+17.0,248221,[FIX] stock: prevent traceback when generating serial/lot numbers,2026-02-11,closed,https://github.com/odoo/odoo/pull/248221
+17.0,174186,[FIX] stock: fix traceback when the user deleted warehouse and creating new scrap,2024-07-23,closed,https://github.com/odoo/odoo/pull/174186
+17.0,225589,[FIX] stock: fixed get product available qty in past with location in context,2025-09-04,closed,https://github.com/odoo/odoo/pull/225589
+17.0,222213,[FIX] stock: report_stock_quantity displays incorrect quants prior to updated sml,2025-08-07,closed,https://github.com/odoo/odoo/pull/222213
+17.0,140152,[FIX] stock: indivisible quantity on serial tracking,2023-10-27,closed,https://github.com/odoo/odoo/pull/140152
+17.0,237621,[FIX] stock: Fix NewId error from delivery_ids_by_lot,2025-11-26,closed,https://github.com/odoo/odoo/pull/237621
+17.0,239273,[FIX] stock: Allow to install demo data outside US company,2025-12-09,closed,https://github.com/odoo/odoo/pull/239273
+17.0,227422,[FIX] stock: fix alignment in delivery slip report,2025-09-16,closed,https://github.com/odoo/odoo/pull/227422
+17.0,228605,[FIX] stock: prevent deletion of moves in ready transfers,2025-09-25,closed,https://github.com/odoo/odoo/pull/228605
+17.0,229420,[FIX] stock: fix unreserve for 2-step delivery,2025-09-30,closed,https://github.com/odoo/odoo/pull/229420
+17.0,232613,[FIX] stock: Prevent global route duplicates on warehouse creation,2025-10-22,closed,https://github.com/odoo/odoo/pull/232613
+17.0,201858,[FIX] stock: fix _merge_moves price_unit comparison,2025-03-14,closed,https://github.com/odoo/odoo/pull/201858
+17.0,217083,[FIX] stock: prevent error when location is unset in stock quant form view,2025-07-02,closed,https://github.com/odoo/odoo/pull/217083
+17.0,229348,[FIX] stock: only reserve from company's locations,2025-09-30,closed,https://github.com/odoo/odoo/pull/229348
+17.0,225287,[FIX] stock: fix spanish translation of Delivery Slip,2025-09-03,closed,https://github.com/odoo/odoo/pull/225287
+17.0,226268,[FIX] stock: add index on company_id,2025-09-10,closed,https://github.com/odoo/odoo/pull/226268
+17.0,205336,[FIX] stock: prevent move date change from updating other moves,2025-04-09,closed,https://github.com/odoo/odoo/pull/205336
+17.0,227995,[FIX] stock: raise a user error at empty picking validation,2025-09-22,closed,https://github.com/odoo/odoo/pull/227995
+17.0,221933,[FIX] stock: reset quantity on location change,2025-08-05,closed,https://github.com/odoo/odoo/pull/221933
+17.0,204945,[FIX] stock:  Prevent error in Product Routes Report if Source Location is empty,2025-04-07,closed,https://github.com/odoo/odoo/pull/204945
+17.0,224434,[FIX] stock: avoid table row page split in reception report,2025-08-27,closed,https://github.com/odoo/odoo/pull/224434
+17.0,219011,[FIX] stock: correct demo address from incoming return slips,2025-07-15,closed,https://github.com/odoo/odoo/pull/219011
+17.0,207745,[FIX] stock: avoid error when scrap location is missing,2025-04-28,closed,https://github.com/odoo/odoo/pull/207745
+17.0,147457,[FIX] stock: prevent the traceback if value is zero,2023-12-26,closed,https://github.com/odoo/odoo/pull/147457
+17.0,188074,[FIX] stock: avoid error when apply putaway strategy on packages,2024-11-21,closed,https://github.com/odoo/odoo/pull/188074
+17.0,220327,[FIX] stock: display stock_package_type ordered by sequence,2025-07-24,closed,https://github.com/odoo/odoo/pull/220327
+17.0,221564,[FIX] stock: make sure default_group_id is used when set for stock picking,2025-08-01,closed,https://github.com/odoo/odoo/pull/221564
+17.0,215887,[FIX] stock: fix IoT reception report printing,2025-06-25,closed,https://github.com/odoo/odoo/pull/215887
+17.0,217282,[FIX] stock: avoid lot requirement error when unbuilding with newly tracked components,2025-07-03,closed,https://github.com/odoo/odoo/pull/217282
+17.0,174802,[FIX] stock: picking origin should not be removed on new move assign,2024-07-29,closed,https://github.com/odoo/odoo/pull/174802
+17.0,215398,[FIX] stock: Prevent the overlapping of rows in reception reports,2025-06-23,closed,https://github.com/odoo/odoo/pull/215398
+17.0,215354,[FIX] stock: center barcode label text below image,2025-06-23,closed,https://github.com/odoo/odoo/pull/215354
+17.0,215424,[FIX] stock: freeze time for the quantity reports tests,2025-06-23,closed,https://github.com/odoo/odoo/pull/215424
+17.0,212165,[FIX] stock: prevent page refresh after multi-print,2025-05-28,closed,https://github.com/odoo/odoo/pull/212165
+17.0,210077,[FIX] stock: Merge moves with price_unit rounding errors,2025-05-15,closed,https://github.com/odoo/odoo/pull/210077
+17.0,210336,[FIX] stock: correct supplier info in an inter-wh transfer,2025-05-16,closed,https://github.com/odoo/odoo/pull/210336
+17.0,206478,[FIX] stock: open empty history quant,2025-04-17,closed,https://github.com/odoo/odoo/pull/206478
+17.0,209442,[FIX] stock: bypass procurement on backorder of mto moves,2025-05-12,closed,https://github.com/odoo/odoo/pull/209442
+17.0,204790,[FIX] stock: bypass picking validation for already validated pickings,2025-04-04,closed,https://github.com/odoo/odoo/pull/204790
+17.0,203765,[FIX] stock: Prevent ValidationError on _set_quantity_done,2025-03-27,closed,https://github.com/odoo/odoo/pull/203765
+17.0,199630,[FIX] stock: Hide Lot/SN column on Detailed Operations,2025-02-27,closed,https://github.com/odoo/odoo/pull/199630
+17.0,201542,[FIX] stock: fix searching on total_route_ids,2025-03-13,closed,https://github.com/odoo/odoo/pull/201542
+17.0,201010,[FIX] stock: prevent duplicate product name on delivery slip,2025-03-10,closed,https://github.com/odoo/odoo/pull/201010
+17.0,188061,[FIX] stock: set the current sn location on sml,2024-11-21,closed,https://github.com/odoo/odoo/pull/188061
+17.0,204991,[FIX] stock: single app build failing because of id order,2025-04-07,closed,https://github.com/odoo/odoo/pull/204991
+17.0,140992,[FIX] stock: fix put_in_pack,2023-11-03,closed,https://github.com/odoo/odoo/pull/140992
+17.0,204449,[FIX] stock: check product compatibility for the default  RR route,2025-04-02,closed,https://github.com/odoo/odoo/pull/204449
+17.0,137100,[FIX] stock: flexible mto,2023-09-29,closed,https://github.com/odoo/odoo/pull/137100
+17.0,202979,[FIX] stock: add special default lot key to context when creating repair,2025-03-21,closed,https://github.com/odoo/odoo/pull/202979
+17.0,198796,[FIX] stock: prevent error while printing report,2025-02-21,closed,https://github.com/odoo/odoo/pull/198796
+17.0,188962,[FIX] stock: remove non deterministic part,2024-11-28,closed,https://github.com/odoo/odoo/pull/188962
+17.0,140745,[FIX] stock: parent location dropdown size,2023-11-02,closed,https://github.com/odoo/odoo/pull/140745
+17.0,141386,[FIX] stock: make show_reserved invisible,2023-11-07,closed,https://github.com/odoo/odoo/pull/141386
+17.0,173854,[FIX] stock: apply putaway when using form,2024-07-19,closed,https://github.com/odoo/odoo/pull/173854
+17.0,164516,[FIX] stock: validate a scrap picking without backorder,2024-05-06,closed,https://github.com/odoo/odoo/pull/164516
+17.0,140294,[FIX] stock: Replace generate_serial widget with button,2023-10-30,closed,https://github.com/odoo/odoo/pull/140294
+17.0,169203,[FIX] stock: hide quants with different company lot,2024-06-13,closed,https://github.com/odoo/odoo/pull/169203
+17.0,164882,[FIX] stock: update warehouse supplier from Form view,2024-05-08,closed,https://github.com/odoo/odoo/pull/164882
+17.0,163540,[FIX] stock: save move before adding move lines,2024-04-26,closed,https://github.com/odoo/odoo/pull/163540
+17.0,160461,[FIX] stock: apply routes for inter-company transactions,2024-04-04,closed,https://github.com/odoo/odoo/pull/160461
+17.0,159038,[FIX] stock: check picked line before check quantity,2024-03-25,closed,https://github.com/odoo/odoo/pull/159038
+17.0,157123,[FIX] stock: generate serial numbers for by-products,2024-03-08,closed,https://github.com/odoo/odoo/pull/157123
+17.0,196835,[FIX] stock: correct inventory nocontent message,2025-02-06,closed,https://github.com/odoo/odoo/pull/196835
+17.0,193745,[FIX] stock: wrong result_package_id,2025-01-15,closed,https://github.com/odoo/odoo/pull/193745
+17.0,197932,[FIX] stock: improve user experience on package picking flow,2025-02-17,closed,https://github.com/odoo/odoo/pull/197932
+17.0,196735,[FIX] stock: correct empty screen message in physical adjustments,2025-02-06,closed,https://github.com/odoo/odoo/pull/196735
+17.0,167037,[FIX] stock : traceback when changing quant_id from SML,2024-05-28,closed,https://github.com/odoo/odoo/pull/167037
+17.0,167505,[FIX] stock : traceback when changing quant_id from SML,2024-05-31,closed,https://github.com/odoo/odoo/pull/167505
+17.0,156300,[FIX] stock: Create a reusable package for internal transfers,2024-03-04,closed,https://github.com/odoo/odoo/pull/156300
+17.0,155433,[FIX] stock: False check company error on interco push,2024-02-26,closed,https://github.com/odoo/odoo/pull/155433
+17.0,197873,[FIX] stock: update precision rounding in package location computation,2025-02-17,closed,https://github.com/odoo/odoo/pull/197873
+17.0,175639,[FIX] stock: compute lot_name from lot_id on SML,2024-08-05,closed,https://github.com/odoo/odoo/pull/175639
+17.0,175850,[FIX] stock: change picking type reservation method on large DB,2024-08-06,closed,https://github.com/odoo/odoo/pull/175850
+17.0,170722,[FIX] stock: avoid reservation by setting quantity on done move,2024-06-25,closed,https://github.com/odoo/odoo/pull/170722
+17.0,178358,[FIX] stock: fill in ml lot if updating quantity from zero,2024-08-29,closed,https://github.com/odoo/odoo/pull/178358
+17.0,167197,[FIX] stock: compute inventory diff qty when quantity_set is updated,2024-05-29,closed,https://github.com/odoo/odoo/pull/167197
+17.0,167007,[FIX] stock: delivery slip has too much info on 1 line,2024-05-28,closed,https://github.com/odoo/odoo/pull/167007
+17.0,161729,[FIX] stock: generate return for less than half of the UOM,2024-04-12,closed,https://github.com/odoo/odoo/pull/161729
+17.0,186730,[FIX] stock: cancel move upstream,2024-11-08,closed,https://github.com/odoo/odoo/pull/186730
+17.0,174373,[FIX] stock: allow check available qty in strict locations,2024-07-24,closed,https://github.com/odoo/odoo/pull/174373
+17.0,158021,[FIX] stock: check Lot_id only on SML that have done quantity,2024-03-18,closed,https://github.com/odoo/odoo/pull/158021
+17.0,193214,[FIX] stock: allow picking validation of already reserved package,2025-01-10,closed,https://github.com/odoo/odoo/pull/193214
+17.0,193531,[FIX] stock: placeholder in count sheet,2025-01-14,closed,https://github.com/odoo/odoo/pull/193531
+17.0,194068,[FIX] stock: allow creation of lotless quant with quantity,2025-01-17,closed,https://github.com/odoo/odoo/pull/194068
+17.0,182557,[FIX] stock: resupply from a warehouse between branches,2024-10-07,closed,https://github.com/odoo/odoo/pull/182557
+17.0,171766,[FIX] stock: 'Pick From' could create sml with picking_id to False,2024-07-03,closed,https://github.com/odoo/odoo/pull/171766
+17.0,188846,[FIX] stock: prioritize routes by sequence in extract_rule,2024-11-27,closed,https://github.com/odoo/odoo/pull/188846
+17.0,192732,[FIX] stock: prevent crash in mobile stock move line view,2025-01-07,closed,https://github.com/odoo/odoo/pull/192732
+17.0,191005,[FIX] stock: prevent error while validating stock move,2024-12-18,closed,https://github.com/odoo/odoo/pull/191005
+17.0,190165,[FIX] stock: correct error message when checking lot_id,2024-12-10,closed,https://github.com/odoo/odoo/pull/190165
+17.0,188953,[FIX] stock: prevent IndexError in _get_rule,2024-11-28,closed,https://github.com/odoo/odoo/pull/188953
+17.0,189473,[FIX] stock: prevent concurrency issue in picking tours,2024-12-03,closed,https://github.com/odoo/odoo/pull/189473
+17.0,188283,[FIX] stock: make lot visible on pickings if not hidden,2024-11-22,closed,https://github.com/odoo/odoo/pull/188283
+17.0,188101,[FIX] stock: avoid merging moves coming from diffrent kit,2024-11-21,closed,https://github.com/odoo/odoo/pull/188101
+17.0,188840,[FIX] stock: onchange lot on moves to reassign move lines,2024-11-27,closed,https://github.com/odoo/odoo/pull/188840
+17.0,188639,[FIX] stock: set production_id on scrap stock move,2024-11-26,closed,https://github.com/odoo/odoo/pull/188639
+17.0,189525,[FIX] stock: prevent error when clicking on replenishment information,2024-12-04,closed,https://github.com/odoo/odoo/pull/189525
+17.0,180677,[FIX] stock: Use partner on picking for delivery address on delivery slip,2024-09-18,closed,https://github.com/odoo/odoo/pull/180677
+17.0,179683,[FIX] stock: Replenishment allowed warehouses,2024-09-09,closed,https://github.com/odoo/odoo/pull/179683
+17.0,187732,[FIX] stock: compute dirty move lines in get_move_line_quant_match,2024-11-19,closed,https://github.com/odoo/odoo/pull/187732
+17.0,175116,[FIX] stock: fixed domain error when locations are None,2024-07-31,closed,https://github.com/odoo/odoo/pull/175116
+17.0,182606,[FIX] stock: prevent needless write on picking,2024-10-07,closed,https://github.com/odoo/odoo/pull/182606
+17.0,185662,[FIX] stock: update stock quant onchange lot quality check,2024-10-29,closed,https://github.com/odoo/odoo/pull/185662
+17.0,174496,[FIX] stock: lot quick create in stock move popup,2024-07-25,closed,https://github.com/odoo/odoo/pull/174496
+17.0,184920,[FIX] stock: display the quant name in detailed operation,2024-10-23,closed,https://github.com/odoo/odoo/pull/184920
+17.0,184538,[FIX] stock: add language to context in traceability report,2024-10-21,closed,https://github.com/odoo/odoo/pull/184538
+17.0,185917,[FIX] stock: update the location in `lot_id` after quantity change,2024-10-30,closed,https://github.com/odoo/odoo/pull/185917
+17.0,174984,[FIX] stock: allow same quant sml when splitting,2024-07-30,closed,https://github.com/odoo/odoo/pull/174984
+17.0,183742,[FIX] stock: use res_model string directly as new resModel,2024-10-15,closed,https://github.com/odoo/odoo/pull/183742
+17.0,180082,[FIX] stock: unreserve backwards on qty decrease,2024-09-12,closed,https://github.com/odoo/odoo/pull/180082
+17.0,179936,[FIX] stock: display report warning in red,2024-09-11,closed,https://github.com/odoo/odoo/pull/179936
+17.0,177545,[FIX] stock: handle immediate transfers reception report,2024-08-22,closed,https://github.com/odoo/odoo/pull/177545
+17.0,179850,[FIX] stock: consider multi-steps in forecast availability,2024-09-11,closed,https://github.com/odoo/odoo/pull/179850
+17.0,178909,[FIX] stock: select first warehouse on Forecast page when multiple are filtered,2024-09-03,closed,https://github.com/odoo/odoo/pull/178909
+17.0,172106,[FIX] stock: report availability from sublocations,2024-07-05,closed,https://github.com/odoo/odoo/pull/172106
+17.0,177612,[FIX] stock: trigger scheduler reservation 'at_confirm',2024-08-22,closed,https://github.com/odoo/odoo/pull/177612
+17.0,175845,[FIX] stock: allow picking type import,2024-08-06,closed,https://github.com/odoo/odoo/pull/175845
+17.0,178226,[FIX] stock: incorrect UoM for quantity in the past,2024-08-28,closed,https://github.com/odoo/odoo/pull/178226
+17.0,177061,[FIX] stock: show lot_ids for byproduct moves,2024-08-19,closed,https://github.com/odoo/odoo/pull/177061
+17.0,178017,[FIX] stock: pick move lines linking to a picked move,2024-08-27,closed,https://github.com/odoo/odoo/pull/178017
+17.0,176709,[FIX] stock: forbid line creation on locked done picking,2024-08-14,closed,https://github.com/odoo/odoo/pull/176709
+17.0,174398,[FIX] stock : Compute reference when change picking_type_id,2024-07-24,closed,https://github.com/odoo/odoo/pull/174398
+17.0,168456,[FIX] stock: incorrect quantity in the past,2024-06-07,closed,https://github.com/odoo/odoo/pull/168456
+17.0,173696,[FIX] stock: import the quant with the correct SN,2024-07-18,closed,https://github.com/odoo/odoo/pull/173696
+17.0,175680,[FIX] stock: update counted quantity widget on blur,2024-08-05,closed,https://github.com/odoo/odoo/pull/175680
+17.0,175655,[FIX] stock: restrict read fields for forecast,2024-08-05,closed,https://github.com/odoo/odoo/pull/175655
+17.0,177711,[FIX] stock: disallow multi-edit for `lot_id` and `quant_id`,2024-08-23,closed,https://github.com/odoo/odoo/pull/177711
+17.0,176181,"[FIX] stock: display the quantity of quants in ""grouped by"" list views",2024-08-08,closed,https://github.com/odoo/odoo/pull/176181
+17.0,176442,[FIX] stock: restore groups_id on Lock/Unlock stock.picking,2024-08-12,closed,https://github.com/odoo/odoo/pull/176442
+17.0,175873,[FIX] stock: change picking type reservation method on large DB,2024-08-06,closed,https://github.com/odoo/odoo/pull/175873
+17.0,174300,[FIX] stock: broken storage location link,2024-07-23,closed,https://github.com/odoo/odoo/pull/174300
+17.0,159137,[FIX] stock: ensures serial number content fits,2024-03-25,closed,https://github.com/odoo/odoo/pull/159137
+17.0,172218,[FIX] stock: fix putting partial picking with multiple dest locations,2024-07-08,closed,https://github.com/odoo/odoo/pull/172218
+17.0,176375,[FIX] stock: set move not picked when its picking is detached from batch,2024-08-09,closed,https://github.com/odoo/odoo/pull/176375
+17.0,172732,[FIX] stock: don't reserve after putting in pack,2024-07-11,closed,https://github.com/odoo/odoo/pull/172732
+17.0,162271,[FIX] stock: compute quantity based on uom,2024-04-17,closed,https://github.com/odoo/odoo/pull/162271
+17.0,172068,[FIX] stock: fix put in pack several move lines with different picking,2024-07-05,closed,https://github.com/odoo/odoo/pull/172068
+17.0,168668,[FIX] stock: fix put tracked products in pack issues,2024-06-10,closed,https://github.com/odoo/odoo/pull/168668
+17.0,169746,[FIX] stock: resolve qty variable name conflict,2024-06-18,closed,https://github.com/odoo/odoo/pull/169746
+17.0,171306,[FIX] stock: show only the product variants on hand quantity,2024-06-28,closed,https://github.com/odoo/odoo/pull/171306
+17.0,169144,[FIX] stock: reserved quantity in scrap,2024-06-12,closed,https://github.com/odoo/odoo/pull/169144
+17.0,141975,[FIX] stock: fix batch transfer validation,2023-11-14,closed,https://github.com/odoo/odoo/pull/141975
+17.0,140094,[FIX] stock: picking validation,2023-10-27,closed,https://github.com/odoo/odoo/pull/140094
+17.0,167553,[FIX] stock: simplify location domains,2024-05-31,closed,https://github.com/odoo/odoo/pull/167553
+17.0,172039,[FIX] stock: move/move_line bad uom conversion,2024-07-05,closed,https://github.com/odoo/odoo/pull/172039
+17.0,172041,[FIX] stock: Block edits to locked stock move line,2024-07-05,closed,https://github.com/odoo/odoo/pull/172041
+17.0,164196,[FIX] stock: fix multi-company rental schedule,2024-05-02,closed,https://github.com/odoo/odoo/pull/164196
+17.0,170341,[FIX] stock: inconsistent mix of move with reservation_date,2024-06-21,closed,https://github.com/odoo/odoo/pull/170341
+17.0,166186,[FIX] stock: bypass reservation on creation of done move,2024-05-21,closed,https://github.com/odoo/odoo/pull/166186
+17.0,151769,[FIX] stock: duplicating warehouse dependencies,2024-01-30,closed,https://github.com/odoo/odoo/pull/151769
+17.0,163318,[FIX] stock: muliple rules leadtime,2024-04-25,closed,https://github.com/odoo/odoo/pull/163318
+17.0,165034,[FIX] stock: remove dead code,2024-05-09,closed,https://github.com/odoo/odoo/pull/165034
+17.0,170718,[FIX] stock: prevent a traceback if product is empty in stock move,2024-06-25,closed,https://github.com/odoo/odoo/pull/170718
+17.0,168055,[FIX] stock: reserve the needed qty from the quant,2024-06-04,closed,https://github.com/odoo/odoo/pull/168055
+17.0,171388,[FIX] stock: create 'stock.lot' records if 'use_existing_lots' is True,2024-07-01,closed,https://github.com/odoo/odoo/pull/171388
+17.0,171305,[FIX] stock: hide placeholder on report when no name on delivery address,2024-06-28,closed,https://github.com/odoo/odoo/pull/171305
+17.0,168162,[FIX] stock: incorrect suggested quantity for sml,2024-06-05,closed,https://github.com/odoo/odoo/pull/168162
+17.0,169816,[FIX] stock: 'picked' to False on Done stock.move(.line),2024-06-18,closed,https://github.com/odoo/odoo/pull/169816
+17.0,140430,[FIX] stock : Put In Pack button,2023-10-31,closed,https://github.com/odoo/odoo/pull/140430
+17.0,140663,[FIX] stock: UI issue at confirmation,2023-11-02,closed,https://github.com/odoo/odoo/pull/140663
+17.0,144574,[FIX] stock: unreserve the correct quantity,2023-12-01,closed,https://github.com/odoo/odoo/pull/144574
+17.0,147128,[FIX] stock: allow validating a backorder,2023-12-21,closed,https://github.com/odoo/odoo/pull/147128
+17.0,149492,[FIX] stock: allow multicompany push flow ,2024-01-16,closed,https://github.com/odoo/odoo/pull/149492
+17.0,156331,[FIX] stock: multistep reciept update quantity,2024-03-04,closed,https://github.com/odoo/odoo/pull/156331
+17.0,163182,[FIX] stock: round w/ `precision_rounding`,2024-04-24,closed,https://github.com/odoo/odoo/pull/163182
+17.0,164665,[FIX] stock: round w/ `precision_rounding`,2024-05-07,closed,https://github.com/odoo/odoo/pull/164665
+17.0,165126,[FIX] stock: correctly select resupply warehouses,2024-05-10,closed,https://github.com/odoo/odoo/pull/165126
+17.0,140114,[FIX] stock: display forecast widget on deliveries,2023-10-27,closed,https://github.com/odoo/odoo/pull/140114
+17.0,140101,[FIX] stock: redirect move lines location dest,2023-10-27,closed,https://github.com/odoo/odoo/pull/140101
+17.0,140060,[FIX] stock: do not reserve expired lots,2023-10-27,closed,https://github.com/odoo/odoo/pull/140060
+17.0,140055,[FIX] stock: compute locations for picking partners,2023-10-27,closed,https://github.com/odoo/odoo/pull/140055
+17.0,140180,[FIX] stock: receipt transfers almost always ready,2023-10-27,closed,https://github.com/odoo/odoo/pull/140180
+17.0,140578,[FIX] stock: allow to validate a draft,2023-10-31,closed,https://github.com/odoo/odoo/pull/140578
+17.0,140577,[FIX] stock: hide forecast button and field,2023-10-31,closed,https://github.com/odoo/odoo/pull/140577
+17.0,141272,[FIX] stock: remove incorrect placeholder + default search,2023-11-06,closed,https://github.com/odoo/odoo/pull/141272
+17.0,155039,[FIX] stock: multiple validation pick empty picking,2024-02-22,closed,https://github.com/odoo/odoo/pull/155039
+17.0,155817,[FIX] stock: leap year cyclic inventory test,2024-02-29,closed,https://github.com/odoo/odoo/pull/155817
+17.0,157444,[FIX] stock: correct typo in stock move,2024-03-12,closed,https://github.com/odoo/odoo/pull/157444
+17.0,158330,[FIX] stock: No backorder for tracked products,2024-03-20,closed,https://github.com/odoo/odoo/pull/158330
+17.0,159448,[FIX] stock: display packaging on delivery slip,2024-03-27,closed,https://github.com/odoo/odoo/pull/159448
+17.0,139913,[FIX] stock: use quantity from new move_id,2023-10-26,closed,https://github.com/odoo/odoo/pull/139913
+17.0,140116,[FIX] stock: remove 'set' and 'clear' quantities buttons,2023-10-27,closed,https://github.com/odoo/odoo/pull/140116
+17.0,140073,[FIX] stock: 2 buttons 'validate' in picking view,2023-10-27,closed,https://github.com/odoo/odoo/pull/140073
+17.0,140172,[FIX] stock: rollback invalid quantity instead of warning,2023-10-27,closed,https://github.com/odoo/odoo/pull/140172
+17.0,140618,[FIX] stock: remove old lines when generating serials,2023-11-01,closed,https://github.com/odoo/odoo/pull/140618
+17.0,141210,[FIX] stock: exclude not-picked mls at validation,2023-11-06,closed,https://github.com/odoo/odoo/pull/141210
+17.0,141527,[FIX] stock: search quant by 'pick from' name,2023-11-07,closed,https://github.com/odoo/odoo/pull/141527
+17.0,171387,[FIX] stock: create 'stock.lot' records if 'use_existing_lots' is True,2024-07-01,closed,https://github.com/odoo/odoo/pull/171387
+17.0,146250,[FIX] stock: support no rules for the product,2023-12-13,closed,https://github.com/odoo/odoo/pull/146250
+17.0,155508,[FIX] stock: set delivered quantity in returns wizard,2024-02-27,closed,https://github.com/odoo/odoo/pull/155508
+17.0,158869,[FIX] stock: set print_label on picking types,2024-03-22,closed,https://github.com/odoo/odoo/pull/158869
+17.0,164517,[FIX] stock: validate a scrap picking without backorder,2024-05-06,closed,https://github.com/odoo/odoo/pull/164517
+17.0,166017,[FIX] stock: disable editing of moves if picking is locked,2024-05-17,closed,https://github.com/odoo/odoo/pull/166017
+17.0,167233,[FIX] stock: remove company check on quant location_id,2024-05-29,closed,https://github.com/odoo/odoo/pull/167233
+17.0,139907,[FIX] stock: correctly show detailed operations on incoming pickings,2023-10-26,closed,https://github.com/odoo/odoo/pull/139907
+17.0,140059,[FIX] stock: missing synch between stock.move and sml,2023-10-27,closed,https://github.com/odoo/odoo/pull/140059
+17.0,140121,[FIX] stock: JS error when opening stock move menu,2023-10-27,closed,https://github.com/odoo/odoo/pull/140121
+17.0,140984,[FIX] stock: hide source package column on incoming pickings,2023-11-03,closed,https://github.com/odoo/odoo/pull/140984
+17.0,141390,[FIX] stock: remove show_reserved from picking type view,2023-11-07,closed,https://github.com/odoo/odoo/pull/141390
+17.0,147692,[FIX] stock: correct field reference in stock report template,2023-12-28,closed,https://github.com/odoo/odoo/pull/147692
+17.0,147815,[FIX] stock: ensure reception report always uses quantity field,2024-01-02,closed,https://github.com/odoo/odoo/pull/147815
+17.0,159376,[FIX] stock: allow changing scrap location with done moves,2024-03-26,closed,https://github.com/odoo/odoo/pull/159376
+17.0,162425,[FIX] stock: prevent opening SM when picking is dirty,2024-04-18,closed,https://github.com/odoo/odoo/pull/162425
+17.0,165705,[FIX] stock: prevent an error  when creating a stock quant,2024-05-16,closed,https://github.com/odoo/odoo/pull/165705
+17.0,140149,[FIX] stock: remove duplicated `should_replenish` field in scrap view,2023-10-27,closed,https://github.com/odoo/odoo/pull/140149
+17.0,145518,[FIX] stock: use pricelist price in zpl label print outs,2023-12-08,closed,https://github.com/odoo/odoo/pull/145518
+17.0,163395,[FIX] stock: don't check 'scrap' move when validating picking,2024-04-25,closed,https://github.com/odoo/odoo/pull/163395
+17.0,142312,[FIX] stock: give correct field name to prepare stock return picking,2023-11-16,closed,https://github.com/odoo/odoo/pull/142312
+17.0,141947,[FIX] stock: get only package with available qty in least package rem…,2023-11-14,closed,https://github.com/odoo/odoo/pull/141947
+17.0,160856,[FIX] stock: in multi company env the product type can be changed.,2024-04-07,closed,https://github.com/odoo/odoo/pull/160856
+17.0,162389,[FIX] stock: use precision_rounding instead of digits with float_is_zero,2024-04-18,closed,https://github.com/odoo/odoo/pull/162389
+17.0,161127,[FIX] stock: update byproduct qty in SM to the qty set on MO,2024-04-09,closed,https://github.com/odoo/odoo/pull/161127
+17.0,165986,"[FIX] stock: make ""SN/lot"" field invisible when the picking is in draft",2024-05-17,closed,https://github.com/odoo/odoo/pull/165986
+17.0,145449,[FIX] stock: fix for TypeError: value.toFixed is not a function on BomOverviewTable caused by False value on quantity,2023-12-07,closed,https://github.com/odoo/odoo/pull/145449
+18.0,304015,[FIX] stock: hide quant filters in portal lot pickers,2026-11-19,open,https://github.com/odoo/odoo/pull/304015
+18.0,305983,[FIX] stock: check product UoM quantities with the product UoM rounding,2026-11-27,open,https://github.com/odoo/odoo/pull/305983
+18.0,298751,[FIX] stock: deliver to inter-company transit sublocations,2026-10-28,open,https://github.com/odoo/odoo/pull/298751
+18.0,284366,[FIX] stock: prevent tracebacks on traceability report,2026-08-25,open,https://github.com/odoo/odoo/pull/284366
+18.0,303074,[FIX] stock: keep done move lines out of the backorder package level,2026-11-16,open,https://github.com/odoo/odoo/pull/303074
+18.0,296808,[FIX] stock: keep the customer address on dropship moves,2026-10-21,open,https://github.com/odoo/odoo/pull/296808
+18.0,296804,[FIX] stock: avoid access error on push rule check,2026-10-21,open,https://github.com/odoo/odoo/pull/296804
+18.0,298441,[FIX] stock: don't pass manual orderpoints in procurement values,2026-10-27,open,https://github.com/odoo/odoo/pull/298441
+18.0,297938,[FIX] stock: remove the store to location from matching list,2026-10-26,open,https://github.com/odoo/odoo/pull/297938
+18.0,296728,[FIX] stock: ignore negative customer quants when checking a SN,2026-10-21,open,https://github.com/odoo/odoo/pull/296728
+18.0,273856,[FIX] stock: Fix package level quantity split,2026-07-02,open,https://github.com/odoo/odoo/pull/273856
+18.0,294931,[FIX] stock: reserve a return from its own source location,2026-10-14,open,https://github.com/odoo/odoo/pull/294931
+18.0,209119,[FIX] stock: Disallow stock users to edit location info,2025-05-08,open,https://github.com/odoo/odoo/pull/209119
+18.0,295304,[FIX] stock: reuse the putaway move line when increasing the quantity,2026-10-15,open,https://github.com/odoo/odoo/pull/295304
+18.0,287340,[FIX] stock: create lots when importing an inventory,2026-09-09,open,https://github.com/odoo/odoo/pull/287340
+18.0,294465,[FIX] stock: update quants of move lines in a coarser UoM,2026-10-13,open,https://github.com/odoo/odoo/pull/294465
+18.0,225064,[FIX] stock: avoid AccessError when confirming SO with Buy replenishm…,2025-09-01,open,https://github.com/odoo/odoo/pull/225064
+18.0,272560,[FIX] stock: prevent over-reservation of serial-tracked products,2026-06-26,open,https://github.com/odoo/odoo/pull/272560
+18.0,286014,"[FIX] stock: reception report ignores cancelled moves, adds display-all context",2026-09-01,open,https://github.com/odoo/odoo/pull/286014
+18.0,183328,[FIX] stock: propagation option in push,2024-10-11,open,https://github.com/odoo/odoo/pull/183328
+18.0,239295,[FIX] stock: reordering rule qty above max,2025-12-09,open,https://github.com/odoo/odoo/pull/239295
+18.0,237982,[FIX] stock: double name on delivery_slip,2025-11-28,open,https://github.com/odoo/odoo/pull/237982
+18.0,210742,[FIX] Stock: column insertion issue in Studio,2025-05-20,open,https://github.com/odoo/odoo/pull/210742
+18.0,227948,[FIX] stock: use _origin.id on _get_weight method,2025-09-22,open,https://github.com/odoo/odoo/pull/227948
+18.0,238702,[FIX] stock: process increase outside of inventory location,2025-12-04,open,https://github.com/odoo/odoo/pull/238702
+18.0,263521,[FIX] stock: prevent error when running the Routes server action,2026-05-08,open,https://github.com/odoo/odoo/pull/263521
+18.0,211465,[FIX] stock: prevent redirect from stock to account on refresh,2025-05-23,open,https://github.com/odoo/odoo/pull/211465
+18.0,181695,[FIX] stock: Fixed Enterprise Widget on Stock Barcode Lookup Module,2024-09-26,open,https://github.com/odoo/odoo/pull/181695
+18.0,202669,[FIX] stock: proper wrap-up after running anotherAction in multi_print,2025-03-20,open,https://github.com/odoo/odoo/pull/202669
+18.0,302903,[FIX] stock: ensure correct MTO rule is selected,2026-11-16,closed,https://github.com/odoo/odoo/pull/302903
+18.0,298781,"[FIX] stock: convert move uom quantities on ""Return All""",2026-10-28,closed,https://github.com/odoo/odoo/pull/298781
+18.0,299448,[FIX] stock: keep the customer address of dropship moves,2026-10-30,closed,https://github.com/odoo/odoo/pull/299448
+18.0,296371,"[FIX] stock: include zero quantity products when searching with ""!=""",2026-10-20,closed,https://github.com/odoo/odoo/pull/296371
+18.0,295307,[FIX] stock: avoid an empty lot when generating lots,2026-10-15,closed,https://github.com/odoo/odoo/pull/295307
+18.0,274686,[FIX] stock: avoid no-op push into final location,2026-07-07,closed,https://github.com/odoo/odoo/pull/274686
+18.0,287474,"[FIX] stock: don't show ""Pick From"" on create-lots-only operations",2026-09-09,closed,https://github.com/odoo/odoo/pull/287474
+18.0,284956,[FIX] stock: keep both packages when merging no-group deliveries,2026-08-27,closed,https://github.com/odoo/odoo/pull/284956
+18.0,275428,[FIX] stock: Handle multi-warehouse in route diagram report test,2026-07-09,closed,https://github.com/odoo/odoo/pull/275428
+18.0,283476,[FIX] stock: made multi-move product readonly in catalog,2026-08-20,closed,https://github.com/odoo/odoo/pull/283476
+18.0,278396,[FIX] stock: take into account difference in uom on forecast,2026-07-24,closed,https://github.com/odoo/odoo/pull/278396
+18.0,283577,[FIX] Stock: Prevent zero demand transfer from changing past forecasted quantity,2026-08-20,closed,https://github.com/odoo/odoo/pull/283577
+18.0,279800,[FIX] stock: allow printing nested traceability reports,2026-07-31,closed,https://github.com/odoo/odoo/pull/279800
+18.0,276686,[FIX] stock: traceback when switching to service product,2026-07-15,closed,https://github.com/odoo/odoo/pull/276686
+18.0,275918,[FIX] stock: adjust broken table layout in inventory report.,2026-07-13,closed,https://github.com/odoo/odoo/pull/275918
+18.0,281164,[FIX] stock: guarantee procurement failure in orderpoint activity test,2026-08-07,closed,https://github.com/odoo/odoo/pull/281164
+18.0,279978,[FIX] stock: limit quantity update to stock users,2026-08-03,closed,https://github.com/odoo/odoo/pull/279978
+18.0,280016,[FIX] stock: keep the operation type location when setting a contact,2026-08-03,closed,https://github.com/odoo/odoo/pull/280016
+18.0,282010,[FIX] stock: allow inventory users to edit qty on hand from product form,2026-08-12,closed,https://github.com/odoo/odoo/pull/282010
+18.0,277133,[FIX] stock: auto unpack in intercompany pickings,2026-07-17,closed,https://github.com/odoo/odoo/pull/277133
+18.0,280718,"[FIX] stock: interco unpack based on move destination, not picking's",2026-08-05,closed,https://github.com/odoo/odoo/pull/280718
+18.0,278443,[FIX] stock: ensure test runs with a single date,2026-07-24,closed,https://github.com/odoo/odoo/pull/278443
+18.0,271535,[FIX] stock: make category route available on replenish,2026-06-23,closed,https://github.com/odoo/odoo/pull/271535
+18.0,277531,[FIX] stock: show quants of products limited to parent company,2026-07-20,closed,https://github.com/odoo/odoo/pull/277531
+18.0,242487,[FIX] stock: fix StockPackageLevel quantity split issue,2026-01-07,closed,https://github.com/odoo/odoo/pull/242487
+18.0,273595,[FIX] stock: show correct company in traceability report header,2026-07-02,closed,https://github.com/odoo/odoo/pull/273595
+18.0,277997,[FIX] stock: improve reservation handling and batch reassignment of m…,2026-07-23,closed,https://github.com/odoo/odoo/pull/277997
+18.0,276688,[FIX] stock: search lots in the checked lines' company,2026-07-15,closed,https://github.com/odoo/odoo/pull/276688
+18.0,277265,[FIX] stock: convert the decrease between the move and line units,2026-07-17,closed,https://github.com/odoo/odoo/pull/277265
+18.0,273284,[FIX] stock: create_uid leak on orderpoint activity,2026-07-01,closed,https://github.com/odoo/odoo/pull/273284
+18.0,273632,[FIX] stock: avoid negative quants on packages upon reverting move line,2026-07-02,closed,https://github.com/odoo/odoo/pull/273632
+18.0,270228,[FIX] stock: speedup package verification during inventory adjustments,2026-06-16,closed,https://github.com/odoo/odoo/pull/270228
+18.0,270985,[FIX] stock: exclude cancelled moves from picking deadline computation,2026-06-19,closed,https://github.com/odoo/odoo/pull/270985
+18.0,268644,[FIX] stock: create_uid leak on orderpoint activity,2026-06-05,closed,https://github.com/odoo/odoo/pull/268644
+18.0,265169,[FIX] stock: preserve reservation order after internal stock relocation,2026-05-19,closed,https://github.com/odoo/odoo/pull/265169
+18.0,266394,[FIX] stock: prevent delivery without serial number,2026-05-26,closed,https://github.com/odoo/odoo/pull/266394
+18.0,264036,[FIX] stock: soft reload after print,2026-05-12,closed,https://github.com/odoo/odoo/pull/264036
+18.0,265179,[FIX] stock: prevent error on replenishment without route,2026-05-19,closed,https://github.com/odoo/odoo/pull/265179
+18.0,243828,[FIX] stock: push to location_final_id when it is a sublocation,2026-01-14,closed,https://github.com/odoo/odoo/pull/243828
+18.0,263080,[FIX] stock: Prevent unexpected serial numbers in outgoing picking.,2026-05-06,closed,https://github.com/odoo/odoo/pull/263080
+18.0,262502,[FIX] stock: fix returned qty when move UoM differs from product UoM,2026-05-04,closed,https://github.com/odoo/odoo/pull/262502
+18.0,256106,[FIX] stock: gather from unreserved quants,2026-03-26,closed,https://github.com/odoo/odoo/pull/256106
+18.0,261333,[FIX] stock: ensure reserved max packaged qty <= demand quantity,2026-04-24,closed,https://github.com/odoo/odoo/pull/261333
+18.0,259804,[FIX] stock: set return_id on backorder return,2026-04-17,closed,https://github.com/odoo/odoo/pull/259804
+18.0,259195,[FIX] stock: Quants_Visibility_With_Multi_Company_Receipt,2026-04-14,closed,https://github.com/odoo/odoo/pull/259195
+18.0,257354,[FIX] stock: fix forecast availability for draft consuming moves,2026-04-02,closed,https://github.com/odoo/odoo/pull/257354
+18.0,254448,[FIX] stock : Fix MemoryError in delivery propagation,2026-03-17,closed,https://github.com/odoo/odoo/pull/254448
+18.0,254330,[FIX] stock: component lot click in tracability report,2026-03-17,closed,https://github.com/odoo/odoo/pull/254330
+18.0,256396,[FIX] stock: handle mutliple and partial returns on stock.lot.report,2026-03-27,closed,https://github.com/odoo/odoo/pull/256396
+18.0,243498,[FIX] stock: make move_line.lot_name reflect lot_id.name,2026-01-13,closed,https://github.com/odoo/odoo/pull/243498
+18.0,252192,[FIX] stock: prevent error when creating scrap order without scrap location,2026-03-05,closed,https://github.com/odoo/odoo/pull/252192
+18.0,238470,[FIX] stock: show units on backorder lines in delivery slip report,2025-12-03,closed,https://github.com/odoo/odoo/pull/238470
+18.0,253010,[FIX] stock: allow reservation from sub locations for returns,2026-03-10,closed,https://github.com/odoo/odoo/pull/253010
+18.0,252271,[FIX] stock: Improve error message on package consistency check,2026-03-05,closed,https://github.com/odoo/odoo/pull/252271
+18.0,250986,[FIX] stock: stock in transit from sublocation,2026-02-26,closed,https://github.com/odoo/odoo/pull/250986
+18.0,251866,[FIX] stock: Prevent RuntimeError on Transit from sublocation,2026-03-03,closed,https://github.com/odoo/odoo/pull/251866
+18.0,251772,[FIX] stock: prevent access error when validating intercompany receipt,2026-03-03,closed,https://github.com/odoo/odoo/pull/251772
+18.0,253323,[FIX] stock: Don't put the destination package for reusable packages,2026-03-11,closed,https://github.com/odoo/odoo/pull/253323
+18.0,248563,[FIX] stock: prevent errors on generating lots,2026-02-13,closed,https://github.com/odoo/odoo/pull/248563
+18.0,247170,[FIX] stock: prevent new move lines from disappearing in moves view,2026-02-04,closed,https://github.com/odoo/odoo/pull/247170
+18.0,248529,[FIX] stock: prevent traceback when generating serial/lot numbers,2026-02-12,closed,https://github.com/odoo/odoo/pull/248529
+18.0,247403,[FIX] stock: make putaway strategy default only to child locations,2026-02-05,closed,https://github.com/odoo/odoo/pull/247403
+18.0,247150,[FIX] stock: prevent invisible serial number when assigning generic stock,2026-02-04,closed,https://github.com/odoo/odoo/pull/247150
+18.0,245447,[FIX] stock: prevent serial number update on ready pickings,2026-01-23,closed,https://github.com/odoo/odoo/pull/245447
+18.0,213400,[FIX] stock: fix move lines order on delivery slips,2025-06-06,closed,https://github.com/odoo/odoo/pull/213400
+18.0,242328,[FIX] stock: put in pack from SML view,2026-01-06,closed,https://github.com/odoo/odoo/pull/242328
+18.0,239229,[FIX] stock: make test deterministic,2025-12-09,closed,https://github.com/odoo/odoo/pull/239229
+18.0,237890,[FIX] stock: break move_dest_ids link upon cancellation,2025-11-28,closed,https://github.com/odoo/odoo/pull/237890
+18.0,236453,[FIX] stock: prevent error when try to create new operation type,2025-11-19,closed,https://github.com/odoo/odoo/pull/236453
+18.0,237512,[FIX] stock: prevent error when report not found,2025-11-26,closed,https://github.com/odoo/odoo/pull/237512
+18.0,238753,[FIX] stock: add hook for barcode/rental override,2025-12-04,closed,https://github.com/odoo/odoo/pull/238753
+18.0,237720,[FIX] stock: Fix NewId error from delivery_ids_by_lot,2025-11-27,closed,https://github.com/odoo/odoo/pull/237720
+18.0,239339,[FIX] stock: Allow to install demo data outside US company,2025-12-09,closed,https://github.com/odoo/odoo/pull/239339
+18.0,230687,[FIX] stock: fix 229958 PR test,2025-10-08,closed,https://github.com/odoo/odoo/pull/230687
+18.0,193785,"[FIX] stock: no backorder when quality failed
+",2025-01-15,closed,https://github.com/odoo/odoo/pull/193785
+18.0,236699,[FIX] stock: reserve on quants at quantity increase,2025-11-20,closed,https://github.com/odoo/odoo/pull/236699
+18.0,234908,[FIX] stock: handle zero qty in search,2025-11-07,closed,https://github.com/odoo/odoo/pull/234908
+18.0,232505,[FIX] stock: Quant balanced without serial number,2025-10-21,closed,https://github.com/odoo/odoo/pull/232505
+18.0,234576,[FIX] stock: base forecast on qty_done rather than demand for done moves,2025-11-05,closed,https://github.com/odoo/odoo/pull/234576
+18.0,234552,[FIX] stock: prevent error when location is unset in stock quant form view,2025-11-05,closed,https://github.com/odoo/odoo/pull/234552
+18.0,232829,[FIX] stock: Prevent global route duplicates on warehouse creation,2025-10-23,closed,https://github.com/odoo/odoo/pull/232829
+18.0,229958,[FIX] stock: fix unreserve for 2-step delivery,2025-10-03,closed,https://github.com/odoo/odoo/pull/229958
+18.0,232516,[FIX] stock: recompute move state when splitting a picking,2025-10-21,closed,https://github.com/odoo/odoo/pull/232516
+18.0,230367,[FIX] stock: Display Lot/SN column on Detailed Operations to allow navigation,2025-10-07,closed,https://github.com/odoo/odoo/pull/230367
+18.0,226120,[FIX] stock: wrong unreserve on reception report,2025-09-09,closed,https://github.com/odoo/odoo/pull/226120
+18.0,214555,[FIX] stock: fix error when clicking on replenishment,2025-06-17,closed,https://github.com/odoo/odoo/pull/214555
+18.0,223251,[FIX] stock: avoid repeating source origin on picking,2025-08-18,closed,https://github.com/odoo/odoo/pull/223251
+18.0,212674,[FIX] stock: append move origin to picking instead of clearing,2025-06-03,closed,https://github.com/odoo/odoo/pull/212674
+18.0,228466,[FIX] stock: add index on company_id,2025-09-24,closed,https://github.com/odoo/odoo/pull/228466
+18.0,227810,[FIX] stock: prevent error when clicking ‘View Diagram’,2025-09-18,closed,https://github.com/odoo/odoo/pull/227810
+18.0,222034,[FIX] stock: move picked not being updated after package undone,2025-08-06,closed,https://github.com/odoo/odoo/pull/222034
+18.0,231636,[FIX] stock: use original move line quantity to avoid extra empty lot lines,2025-10-15,closed,https://github.com/odoo/odoo/pull/231636
+18.0,225698,[FIX] stock : show warning when warehouse doesn't exists,2025-09-05,closed,https://github.com/odoo/odoo/pull/225698
+18.0,229304,[FIX] stock: correct location domain for quantities computations in strict mode,2025-09-30,closed,https://github.com/odoo/odoo/pull/229304
+18.0,228465,[FIX] stock: raise a user error at empty picking validation,2025-09-24,closed,https://github.com/odoo/odoo/pull/228465
+18.0,228840,[FIX] stock: make lot_ids readonly on product tracked by lot,2025-09-26,closed,https://github.com/odoo/odoo/pull/228840
+18.0,219858,[FIX] stock: fix the wrong language in return label report,2025-07-22,closed,https://github.com/odoo/odoo/pull/219858
+18.0,216111,[FIX] stock: return serial for exchange,2025-06-26,closed,https://github.com/odoo/odoo/pull/216111
+18.0,191773,[FIX] stock: prevent an error when compute display name for stock quant,2024-12-26,closed,https://github.com/odoo/odoo/pull/191773
+18.0,224503,[FIX] stock: avoid table row page split in reception report,2025-08-27,closed,https://github.com/odoo/odoo/pull/224503
+18.0,184820,[FIX] stock: prevent error for empty picking,2024-10-23,closed,https://github.com/odoo/odoo/pull/184820
+18.0,221160,[FIX] stock: prevent traceback when returning products,2025-07-30,closed,https://github.com/odoo/odoo/pull/221160
+18.0,221789,[FIX] stock: correct demo address from incoming return slips,2025-08-04,closed,https://github.com/odoo/odoo/pull/221789
+18.0,222241,[FIX] stock: consider push move chains in product forecast,2025-08-07,closed,https://github.com/odoo/odoo/pull/222241
+18.0,208215,[FIX] stock: prevent error while creating new warehouse,2025-05-01,closed,https://github.com/odoo/odoo/pull/208215
+18.0,222612,[FIX] stock: avoid lot requirement error when unbuilding with newly tracked components,2025-08-12,closed,https://github.com/odoo/odoo/pull/222612
+18.0,221195,[FIX] stock: display stock_package_type ordered by sequence,2025-07-30,closed,https://github.com/odoo/odoo/pull/221195
+18.0,216612,[FIX] stock: fix on-hand and forecasted in return for exchange,2025-06-30,closed,https://github.com/odoo/odoo/pull/216612
+18.0,218437,[FIX] stock: Prevent the overlapping of rows in reception reports,2025-07-10,closed,https://github.com/odoo/odoo/pull/218437
+18.0,217889,[FIX] stock: avoid traceback when creating replenishment,2025-07-08,closed,https://github.com/odoo/odoo/pull/217889
+18.0,219049,[FIX] stock: avoid quant dupplication due to quant cache with packages,2025-07-15,closed,https://github.com/odoo/odoo/pull/219049
+18.0,217732,[FIX] stock: prevent internal transfers from affecting available quantity in past inventory reports,2025-07-07,closed,https://github.com/odoo/odoo/pull/217732
+18.0,219939,[FIX] stock: Prevent shipping weight from reverting to previous value.,2025-07-22,closed,https://github.com/odoo/odoo/pull/219939
+18.0,212355,[FIX] stock: Fix neg_moves with location_dest taken from rule,2025-05-30,closed,https://github.com/odoo/odoo/pull/212355
+18.0,217919,[FIX] stock: prevent zero rounding error in reordering rules,2025-07-08,closed,https://github.com/odoo/odoo/pull/217919
+18.0,209860,[FIX] stock: add quantity field dependency lot gen,2025-05-14,closed,https://github.com/odoo/odoo/pull/209860
+18.0,214545,[FIX] stock: ensure bold table headers in PDF report rendering,2025-06-17,closed,https://github.com/odoo/odoo/pull/214545
+18.0,216645,[FIX] stock: clean tour test_add_new_line_in_detailled_op,2025-06-30,closed,https://github.com/odoo/odoo/pull/216645
+18.0,214238,[FIX] stock: Print each package of a report on a separate page,2025-06-13,closed,https://github.com/odoo/odoo/pull/214238
+18.0,200190,[FIX] stock: orderpoint `qty_to_order` search & selective unlink,2025-03-04,closed,https://github.com/odoo/odoo/pull/200190
+18.0,210784,[FIX] stock: allow to revoke write access on location,2025-05-20,closed,https://github.com/odoo/odoo/pull/210784
+18.0,206111,[FIX] stock: hide sign button after signature validation,2025-04-15,closed,https://github.com/odoo/odoo/pull/206111
+18.0,204764,[FIX] stock: add description to DTE guide,2025-04-04,closed,https://github.com/odoo/odoo/pull/204764
+18.0,205192,[FIX] stock: bypass procurement on backorder of mto moves,2025-04-08,closed,https://github.com/odoo/odoo/pull/205192
+18.0,201846,[FIX] stock: assign move with same group first,2025-03-14,closed,https://github.com/odoo/odoo/pull/201846
+18.0,206826,[FIX] stock: remove location final reach on push check,2025-04-22,closed,https://github.com/odoo/odoo/pull/206826
+18.0,206959,[FIX] stock: stock.group_production_lot was missing group to admin,2025-04-23,closed,https://github.com/odoo/odoo/pull/206959
+18.0,194702,[FIX] stock: ensure company field is required for scrap orders,2025-01-22,closed,https://github.com/odoo/odoo/pull/194702
+18.0,188565,[FIX] stock: fix replenishment creation,2024-11-26,closed,https://github.com/odoo/odoo/pull/188565
+18.0,204170,[FIX] stock: find push rule based on active companies,2025-03-31,closed,https://github.com/odoo/odoo/pull/204170
+18.0,204606,[FIX] stock: delete the warning when snooze superuser-created orderpoint,2025-04-03,closed,https://github.com/odoo/odoo/pull/204606
+18.0,201564,[FIX] stock: improve traceability PDF header spacing,2025-03-13,closed,https://github.com/odoo/odoo/pull/201564
+18.0,200564,[FIX] stock: check for null dates,2025-03-06,closed,https://github.com/odoo/odoo/pull/200564
+18.0,195396,[FIX] stock: fix import lots dialog layout,2025-01-28,closed,https://github.com/odoo/odoo/pull/195396
+18.0,181805,[FIX] stock: remember orderpoint horizon setting,2024-09-27,closed,https://github.com/odoo/odoo/pull/181805
+18.0,198174,[FIX] stock: access error on replenishment,2025-02-18,closed,https://github.com/odoo/odoo/pull/198174
+18.0,202924,[FIX] stock: allow inventory adjustments for products in non-company specific location,2025-03-21,closed,https://github.com/odoo/odoo/pull/202924
+18.0,200777,[FIX] stock: raise warning when superuser-created order point is snoozed,2025-03-07,closed,https://github.com/odoo/odoo/pull/200777
+18.0,197741,[FIX] stock: display all information on Route Rule,2025-02-14,closed,https://github.com/odoo/odoo/pull/197741
+18.0,201237,[FIX] stock: use the product's UoM quantity to calculate reserved qty,2025-03-11,closed,https://github.com/odoo/odoo/pull/201237
+18.0,197739,[FIX] stock: resolve error portal user click time spent on subtasks,2025-02-14,closed,https://github.com/odoo/odoo/pull/197739
+18.0,192897,[FIX] stock: Reintroduce global visibility_days for reordering rules,2025-01-08,closed,https://github.com/odoo/odoo/pull/192897
+18.0,198724,[FIX] stock: give fallback value for origin while creating exchange return,2025-02-21,closed,https://github.com/odoo/odoo/pull/198724
+18.0,188201,[FIX] stock: soft correct unsynch between quant and stock.move.line,2024-11-22,closed,https://github.com/odoo/odoo/pull/188201
+18.0,198192,[FIX] stock: make mtso act as mto in adjust procure method,2025-02-18,closed,https://github.com/odoo/odoo/pull/198192
+18.0,192641,[FIX] stock: track returned and unreturned products from customer report,2025-01-07,closed,https://github.com/odoo/odoo/pull/192641
+18.0,194169,[FIX] stock: make the table take the whole width,2025-01-17,closed,https://github.com/odoo/odoo/pull/194169
+18.0,191934,[FIX] stock: sync SM's dest loc with picking's dest loc,2024-12-27,closed,https://github.com/odoo/odoo/pull/191934
+18.0,190178,[FIX] stock: remove to reorder filter,2024-12-10,closed,https://github.com/odoo/odoo/pull/190178
+18.0,188441,[FIX] stock: fix traceback when user creates a new replenishment record,2024-11-25,closed,https://github.com/odoo/odoo/pull/188441
+18.0,185106,[FIX] stock: add name to mobile kanban create view,2024-10-24,closed,https://github.com/odoo/odoo/pull/185106
+18.0,181631,[FIX] stock: report rule table scss,2024-09-26,closed,https://github.com/odoo/odoo/pull/181631
+18.0,180081,[FIX] stock: collection of 18.0 bugfixes for mrp,2024-09-12,closed,https://github.com/odoo/odoo/pull/180081
+18.0,182086,[FIX] stock: disable drag & drop in operations kanban view,2024-09-30,closed,https://github.com/odoo/odoo/pull/182086
+18.0,181545,[FIX] stock: reserve on inter-company transit location,2024-09-26,closed,https://github.com/odoo/odoo/pull/181545
+19.0,306787,[FIX] stock: reset shipping weight when emptying package,2026-12-01,open,https://github.com/odoo/odoo/pull/306787
+19.0,305629,[FIX] stock: avoid merging transfers to different addresses,2026-11-26,open,https://github.com/odoo/odoo/pull/305629
+19.0,303186,[FIX] stock: readd assigned name to count history,2026-11-16,open,https://github.com/odoo/odoo/pull/303186
+19.0,305626,[FIX] stock: prevent error when setting lots on multiple moves,2026-11-26,open,https://github.com/odoo/odoo/pull/305626
+19.0,306182,[FIX] stock: keep MTO links of moves that bypass the reservation,2026-11-27,open,https://github.com/odoo/odoo/pull/306182
+19.0,293876,[FIX] stock: update forecast availability when demand changes,2026-10-09,open,https://github.com/odoo/odoo/pull/293876
+19.0,228148,[FIX] stock: perf improvement,2025-09-23,open,https://github.com/odoo/odoo/pull/228148
+19.0,292285,[FIX] stock: hide view locations from source and destination locations,2026-10-03,open,https://github.com/odoo/odoo/pull/292285
+19.0,283148,[FIX] stock: style the traceability report PDF,2026-08-19,open,https://github.com/odoo/odoo/pull/283148
+19.0,288062,[FIX] stock: do not truncate names at view locations,2026-09-14,open,https://github.com/odoo/odoo/pull/288062
+19.0,290963,[FIX] stock: Recompute qty_to_order_computed for manual orderpoints in scheduler,2026-09-29,open,https://github.com/odoo/odoo/pull/290963
+19.0,280649,[FIX] stock: exclude view type locations in picking,2026-08-05,open,https://github.com/odoo/odoo/pull/280649
+19.0,289265,[FIX] stock: take negative quantities into acount when computing forecast_availability,2026-09-18,open,https://github.com/odoo/odoo/pull/289265
+19.0,247411,[FIX] stock: optimize _get_domain_locations performance,2026-02-05,open,https://github.com/odoo/odoo/pull/247411
+19.0,247373,[FIX] stock: optimize _get_domain_locations performance,2026-02-05,open,https://github.com/odoo/odoo/pull/247373
+19.0,283083,[FIX] stock: let orderpoints not exceed product_max_qty,2026-08-18,open,https://github.com/odoo/odoo/pull/283083
+19.0,230064,[FIX] stock: fix PDF layout in report_picking,2025-10-06,open,https://github.com/odoo/odoo/pull/230064
+19.0,258550,[FIX] stock: only enforce serial lot uniqueness,2026-04-10,open,https://github.com/odoo/odoo/pull/258550
+19.0,252495,[FIX] stock: allow seeing lot of parent company,2026-03-06,open,https://github.com/odoo/odoo/pull/252495
+19.0,305940,[FIX] stock: fix clearing package names in batch,2026-11-27,closed,https://github.com/odoo/odoo/pull/305940
+19.0,269389,[FIX] stock: exclude pickingless move lines from package picking_ids,2026-06-10,open,https://github.com/odoo/odoo/pull/269389
+19.0,264139,[FIX] stock: double ml when move quantity > initial demand,2026-05-12,open,https://github.com/odoo/odoo/pull/264139
+19.0,238964,[FIX] stock: show lot location for multiple quants,2025-12-06,open,https://github.com/odoo/odoo/pull/238964
+19.0,241662,[FIX] stock: handle no longer entire pack more easily,2025-12-30,open,https://github.com/odoo/odoo/pull/241662
+19.0,234116,[FIX] stock: correct route domain in Replenishment menu and wizard,2025-11-03,open,https://github.com/odoo/odoo/pull/234116
+19.0,303688,[FIX] stock: ensure correct MTO rule is selected,2026-11-18,closed,https://github.com/odoo/odoo/pull/303688
+19.0,254904,[FIX] stock: use picking.owner_id to restrict quant reservation in _action_assign(),2026-03-19,open,https://github.com/odoo/odoo/pull/254904
+19.0,305691,[FIX] stock: avoid merging a move into a picked one,2026-11-26,closed,https://github.com/odoo/odoo/pull/305691
+19.0,301180,[FIX] stock: prevent future deliveries showing as late,2026-11-05,closed,https://github.com/odoo/odoo/pull/301180
+19.0,301365,[FIX] stock: set picking on move lines added on mobile,2026-11-06,closed,https://github.com/odoo/odoo/pull/301365
+19.0,297473,[FIX] stock: deliver to inter-company transit sublocations,2026-10-23,closed,https://github.com/odoo/odoo/pull/297473
+19.0,297064,[FIX] stock: ignore float noise in orderpoint multiple rounding,2026-10-22,closed,https://github.com/odoo/odoo/pull/297064
+19.0,295862,[FIX] stock: use orderpoint company horizon in lead days,2026-10-19,closed,https://github.com/odoo/odoo/pull/295862
+19.0,295693,[FIX] stock: avoid an empty lot when generating lots,2026-10-16,closed,https://github.com/odoo/odoo/pull/295693
+19.0,270322,[FIX] stock: fix tooltip on time to replenish in forecast report,2026-06-16,closed,https://github.com/odoo/odoo/pull/270322
+19.0,293998,[FIX] stock: sync final location when changing a picking's operation type,2026-10-09,closed,https://github.com/odoo/odoo/pull/293998
+19.0,293493,[FIX] stock: set imported quantity on hand instead of adding it,2026-10-08,closed,https://github.com/odoo/odoo/pull/293493
+19.0,287356,[FIX] stock: take into account difference in uom on forecast,2026-09-09,closed,https://github.com/odoo/odoo/pull/287356
+19.0,249997,[FIX] stock: auto-fill destination package  when selecting quant manually,2026-02-23,closed,https://github.com/odoo/odoo/pull/249997
+19.0,285988,[FIX] stock: fix StockPackageLevel quantity split issue,2026-09-01,closed,https://github.com/odoo/odoo/pull/285988
+19.0,291160,[FIX] stock: Handle multi-warehouse in route diagram report test,2026-09-29,closed,https://github.com/odoo/odoo/pull/291160
+19.0,289942,[FIX] stock: reset `is_entire_pack` on move line creation,2026-09-22,closed,https://github.com/odoo/odoo/pull/289942
+19.0,288594,[FIX] stock: only filter putaway rules by category when set,2026-09-16,closed,https://github.com/odoo/odoo/pull/288594
+19.0,283792,[FIX] stock: round quantities aggregated across move lines,2026-08-21,closed,https://github.com/odoo/odoo/pull/283792
+19.0,290071,"[FIX] stock: don't show ""Pick From"" on create-lots-only operations",2026-09-22,closed,https://github.com/odoo/odoo/pull/290071
+19.0,287889,[FIX] stock: reserve a return picking's stock from its own source location,2026-09-11,closed,https://github.com/odoo/odoo/pull/287889
+19.0,274676,[FIX] stock: allow selecting result packages for different products,2026-07-07,closed,https://github.com/odoo/odoo/pull/274676
+19.0,281979,[FIX] stock: correctly compute the quantity forecast once the on-hand quant is unlinked,2026-08-12,closed,https://github.com/odoo/odoo/pull/281979
+19.0,287820,[FIX] stock: keep both packages when merging no-group deliveries,2026-09-11,closed,https://github.com/odoo/odoo/pull/287820
+19.0,275981,[FIX] stock: avoid read access error on push rule check,2026-07-13,closed,https://github.com/odoo/odoo/pull/275981
+19.0,288255,[FIX] stock:  adjust basic tour for l10n_tr_nilvera_edispatch custom js classes,2026-09-15,closed,https://github.com/odoo/odoo/pull/288255
+19.0,285593,[FIX] stock: Allow users to remove graph from overview,2026-08-31,closed,https://github.com/odoo/odoo/pull/285593
+19.0,246517,[FIX] stock: prevent serial number update on ready pickings,2026-01-30,closed,https://github.com/odoo/odoo/pull/246517
+19.0,285013,[FIX] stock: adjust broken table layout in inventory report.,2026-08-27,closed,https://github.com/odoo/odoo/pull/285013
+19.0,282168,[FIX] stock: replenish source of internal location transfers,2026-08-13,closed,https://github.com/odoo/odoo/pull/282168
+19.0,283177,[FIX] stock: exclude external moves from outgoing forecast virtual reservation,2026-08-19,closed,https://github.com/odoo/odoo/pull/283177
+19.0,283886,[FIX] stock: keep the operation type location when setting a contact,2026-08-21,closed,https://github.com/odoo/odoo/pull/283886
+19.0,280741,[FIX] stock: auto unpack in intercompany pickings,2026-08-05,closed,https://github.com/odoo/odoo/pull/280741
+19.0,284000,[FIX] Stock: Prevent zero demand transfer from changing past forecasted quantity,2026-08-21,closed,https://github.com/odoo/odoo/pull/284000
+19.0,280289,[FIX] stock: allow printing nested traceability reports,2026-08-04,closed,https://github.com/odoo/odoo/pull/280289
+19.0,281297,[FIX] stock: guarantee procurement failure in orderpoint activity test,2026-08-07,closed,https://github.com/odoo/odoo/pull/281297
+19.0,282209,[FIX] stock: relocate a quant stored in an already reserved package,2026-08-13,closed,https://github.com/odoo/odoo/pull/282209
+19.0,283092,[FIX] stock: allow inventory users to edit qty on hand from product form,2026-08-18,closed,https://github.com/odoo/odoo/pull/283092
+19.0,282524,[FIX] stock: restrict lot/serial and pick-from selection to available quantity,2026-08-14,closed,https://github.com/odoo/odoo/pull/282524
+19.0,282895,[FIX] stock: wrong inventory at date when move line and header destinations differ,2026-08-18,closed,https://github.com/odoo/odoo/pull/282895
+19.0,279234,[FIX] stock: make category route available on replenish,2026-07-29,closed,https://github.com/odoo/odoo/pull/279234
+19.0,278838,[FIX] stock: set customer location on moves dest,2026-07-28,closed,https://github.com/odoo/odoo/pull/278838
+19.0,279116,[FIX] stock: cost history opens the wrong product,2026-07-29,closed,https://github.com/odoo/odoo/pull/279116
+19.0,279565,[FIX] stock: ensure test runs with a single date,2026-07-30,closed,https://github.com/odoo/odoo/pull/279565
+19.0,280083,[FIX] stock: show quants of products limited to parent company,2026-08-03,closed,https://github.com/odoo/odoo/pull/280083
+19.0,268799,[FIX] stock: fix user permission to edit lots,2026-06-08,closed,https://github.com/odoo/odoo/pull/268799
+19.0,278278,[FIX] stock: show correct company in traceability report header,2026-07-24,closed,https://github.com/odoo/odoo/pull/278278
+19.0,278198,[FIX] stock: past qty_available must use move lines,2026-07-23,closed,https://github.com/odoo/odoo/pull/278198
+19.0,277797,[FIX] stock: propose source package as destination package before save,2026-07-22,closed,https://github.com/odoo/odoo/pull/277797
+19.0,271552,[FIX] stock: prevent wrong domain location,2026-06-23,closed,https://github.com/odoo/odoo/pull/271552
+19.0,270409,[FIX] stock: fix past qty for consigned stock,2026-06-16,closed,https://github.com/odoo/odoo/pull/270409
+19.0,277377,[FIX] stock: search lots in the checked lines' company,2026-07-17,closed,https://github.com/odoo/odoo/pull/277377
+19.0,278123,[FIX] stock: correct way to build a many2one custom field,2026-07-23,closed,https://github.com/odoo/odoo/pull/278123
+19.0,272735,[FIX] stock: activity notification issue for Lot/Serial,2026-06-29,closed,https://github.com/odoo/odoo/pull/272735
+19.0,271564,[FIX] stock: correct product description height in picking form,2026-06-23,closed,https://github.com/odoo/odoo/pull/271564
+19.0,244681,[FIX] stock: Restore StockQuant records on 'is_storable' update,2026-01-20,closed,https://github.com/odoo/odoo/pull/244681
+19.0,273985,[FIX] stock: use existing quants when switching is_storable,2026-07-03,closed,https://github.com/odoo/odoo/pull/273985
+19.0,278148,[FIX] stock: convert the decrease between the move and line units,2026-07-23,closed,https://github.com/odoo/odoo/pull/278148
+19.0,273388,[FIX] stock: prevent view as destination picking,2026-07-01,closed,https://github.com/odoo/odoo/pull/273388
+19.0,274575,[FIX] stock: Syntax error on forecast_details view,2026-07-06,closed,https://github.com/odoo/odoo/pull/274575
+19.0,275436,[FIX] stock: create_uid leak on orderpoint activity,2026-07-09,closed,https://github.com/odoo/odoo/pull/275436
+19.0,272393,[FIX] stock: minor domain fix after refactoring.,2026-06-26,closed,https://github.com/odoo/odoo/pull/272393
+19.0,275565,[FIX] stock: keep on-hand when re-tracking product,2026-07-10,closed,https://github.com/odoo/odoo/pull/275565
+19.0,276582,[FIX] stock: mark transfer as printed when report is printed from actions menu,2026-07-15,closed,https://github.com/odoo/odoo/pull/276582
+19.0,274364,[FIX] stock: reset counted inventory quantity only after manual input,2026-07-06,closed,https://github.com/odoo/odoo/pull/274364
+19.0,273442,[FIX] stock: account for existing quants when making product storable,2026-07-01,closed,https://github.com/odoo/odoo/pull/273442
+19.0,274832,[FIX] stock: recompute orderpoint qty_to_order after receipt move deletion,2026-07-07,closed,https://github.com/odoo/odoo/pull/274832
+19.0,268616,[FIX] stock : prevent error when running procurement cron job,2026-06-05,closed,https://github.com/odoo/odoo/pull/268616
+19.0,274167,[FIX] stock: avoid negative quants on packages upon reverting move line,2026-07-03,closed,https://github.com/odoo/odoo/pull/274167
+19.0,271890,[FIX] stock: exclude cancelled moves from picking deadline computation,2026-06-24,closed,https://github.com/odoo/odoo/pull/271890
+19.0,270445,[FIX] stock: speedup package verification during inventory adjustments,2026-06-16,closed,https://github.com/odoo/odoo/pull/270445
+19.0,266811,[FIX] stock: normalize move UoM in forecast report,2026-05-27,closed,https://github.com/odoo/odoo/pull/266811
+19.0,270563,[FIX] stock: avoid opening new scrap form when not using scrap,2026-06-17,closed,https://github.com/odoo/odoo/pull/270563
+19.0,271766,[FIX] stock: UoM conversion for done moves in report_stock_quantity,2026-06-24,closed,https://github.com/odoo/odoo/pull/271766
+19.0,269105,[FIX] stock: opening quants in multicompany,2026-06-09,closed,https://github.com/odoo/odoo/pull/269105
+19.0,264638,[FIX] stock: prevent crash in forecast report for archived products,2026-05-15,closed,https://github.com/odoo/odoo/pull/264638
+19.0,269973,[FIX] stock: preserve reservation order after internal stock relocation,2026-06-14,closed,https://github.com/odoo/odoo/pull/269973
+19.0,268879,[FIX] stock: prevent forecast/on_hand/replenish on tmpl without variant,2026-06-08,closed,https://github.com/odoo/odoo/pull/268879
+19.0,256894,[FIX] stock: Don't create inventory adjustments with 0 quantity,2026-03-31,closed,https://github.com/odoo/odoo/pull/256894
+19.0,263037,[FIX] stock: enable lot_ids edition on lot tracked moves,2026-05-06,closed,https://github.com/odoo/odoo/pull/263037
+19.0,267653,[FIX] stock: avoid unavailable link to outermost package,2026-06-02,closed,https://github.com/odoo/odoo/pull/267653
+19.0,264224,[FIX] stock: Handle mixed packaged lines,2026-05-12,closed,https://github.com/odoo/odoo/pull/264224
+19.0,266632,[FIX] stock: prevent delivery without serial number,2026-05-27,closed,https://github.com/odoo/odoo/pull/266632
+19.0,265032,[FIX] stock: fix package widget for multi-level packages,2026-05-18,closed,https://github.com/odoo/odoo/pull/265032
+19.0,268783,[FIX] stock: preserve MTO link when store step uses a sublocation,2026-06-08,closed,https://github.com/odoo/odoo/pull/268783
+19.0,268942,[FIX] stock: prevent over-reservation of serial-tracked products under concurrent transactions,2026-06-08,closed,https://github.com/odoo/odoo/pull/268942
+19.0,266259,[FIX] stock: Prevent unexpected serial numbers in outgoing picking.,2026-05-23,closed,https://github.com/odoo/odoo/pull/266259
+19.0,265444,[FIX] stock: prevent error on replenishment without route,2026-05-20,closed,https://github.com/odoo/odoo/pull/265444
+19.0,263102,[FIX] stock: gather from unreserved quants,2026-05-06,closed,https://github.com/odoo/odoo/pull/263102
+19.0,263751,[FIX] stock: prevent traceback when set destination package unlocked move line,2026-05-11,closed,https://github.com/odoo/odoo/pull/263751
+19.0,263114,[FIX] stock: ensure reserved max packaged qty <= demand quantity,2026-05-06,closed,https://github.com/odoo/odoo/pull/263114
+19.0,253498,[FIX] stock: restore table borders in picking operations report,2026-03-12,closed,https://github.com/odoo/odoo/pull/253498
+19.0,263366,[FIX] stock: avoid unassign crash on empty source document,2026-05-07,closed,https://github.com/odoo/odoo/pull/263366
+19.0,265206,[FIX] stock: ensure packaging unit and qty are shown for validated transfers.,2026-05-19,closed,https://github.com/odoo/odoo/pull/265206
+19.0,258504,[FIX] stock: fix forecast availability for draft consuming moves,2026-04-09,closed,https://github.com/odoo/odoo/pull/258504
+19.0,261831,[FIX] stock: set return_id on backorder return,2026-04-28,closed,https://github.com/odoo/odoo/pull/261831
+19.0,256006,[FIX] stock: round replenishment qty when UoM matches,2026-03-26,closed,https://github.com/odoo/odoo/pull/256006
+19.0,262722,[FIX] stock: ensure packaging unit and qty are shown for validated transfers.,2026-05-05,closed,https://github.com/odoo/odoo/pull/262722
+19.0,257141,[FIX] stock: correctly estimate component availability on MO,2026-04-01,closed,https://github.com/odoo/odoo/pull/257141
+19.0,254170,[FIX] stock: split line with receipt date,2026-03-16,closed,https://github.com/odoo/odoo/pull/254170
+19.0,257872,[FIX] stock: Prevent traceback when printing product labels via IoT,2026-04-07,closed,https://github.com/odoo/odoo/pull/257872
+19.0,259733,[FIX] stock: Quants_Visibility_With_Multi_Company_Receipt,2026-04-16,closed,https://github.com/odoo/odoo/pull/259733
+19.0,258871,[FIX] stock: avoid unnecessary procurement for mts_else_mto moves,2026-04-13,closed,https://github.com/odoo/odoo/pull/258871
+19.0,250587,[FIX] stock: correct ordered quantity computation in delivery slip,2026-02-25,closed,https://github.com/odoo/odoo/pull/250587
+19.0,258157,[FIX] stock: allow opening records in forecasted report,2026-04-08,closed,https://github.com/odoo/odoo/pull/258157
+19.0,258392,[FIX] stock: use the move UoM when generating lots,2026-04-09,closed,https://github.com/odoo/odoo/pull/258392
+19.0,254522,[FIX] stock : Fix MemoryError in delivery propagation,2026-03-17,closed,https://github.com/odoo/odoo/pull/254522
+19.0,253958,[FIX] stock: correctly estimate available quantity in stock for mtso,2026-03-13,closed,https://github.com/odoo/odoo/pull/253958
+19.0,261072,[FIX] stock: reserve waiting moves if stock arrives in a child location,2026-04-23,closed,https://github.com/odoo/odoo/pull/261072
+19.0,259979,"[FIX] stock: restrict reference field to readonly, not writable by users",2026-04-17,closed,https://github.com/odoo/odoo/pull/259979
+19.0,256849,[FIX] stock: show correct quantities on delivery slip,2026-03-31,closed,https://github.com/odoo/odoo/pull/256849
+19.0,258496,[FIX] stock: prevent new move lines from disappearing in moves view,2026-04-09,closed,https://github.com/odoo/odoo/pull/258496
+19.0,253955,[FIX] stock: set a reference on rr,2026-03-13,closed,https://github.com/odoo/odoo/pull/253955
+19.0,254399,[FIX] stock : allow bulk counted quantity edit,2026-03-17,closed,https://github.com/odoo/odoo/pull/254399
+19.0,258235,[FIX] stock: show units on backorder lines in delivery slip report,2026-04-08,closed,https://github.com/odoo/odoo/pull/258235
+19.0,255764,[FIX] stock: update picking shipping_weight with pack type,2026-03-25,closed,https://github.com/odoo/odoo/pull/255764
+19.0,254380,[FIX] stock: reset inventory on product inventory tracking change,2026-03-17,closed,https://github.com/odoo/odoo/pull/254380
+19.0,253402,[FIX] stock: prevent error on missing sequence,2026-03-11,closed,https://github.com/odoo/odoo/pull/253402
+19.0,256501,[FIX] stock: prevent error when creating scrap order without scrap location,2026-03-27,closed,https://github.com/odoo/odoo/pull/256501
+19.0,253251,[FIX] stock: print inventory count sheet with minimal accesses,2026-03-11,closed,https://github.com/odoo/odoo/pull/253251
+19.0,251253,[FIX] stock: compute quantities through to_date,2026-02-27,closed,https://github.com/odoo/odoo/pull/251253
+19.0,257011,[FIX] stock: log cancel activity only if the move is linked to a picking,2026-04-01,closed,https://github.com/odoo/odoo/pull/257011
+19.0,252422,[FIX] stock: Improve error message on package consistency check,2026-03-06,closed,https://github.com/odoo/odoo/pull/252422
+19.0,254765,[FIX] stock: Don't put the destination package for reusable packages,2026-03-19,closed,https://github.com/odoo/odoo/pull/254765
+19.0,253618,[FIX] stock: increment subsequences by date_range on lot generation,2026-03-12,closed,https://github.com/odoo/odoo/pull/253618
+19.0,251338,[FIX] stock: prevent traceback when using replenishment multiples,2026-02-27,closed,https://github.com/odoo/odoo/pull/251338
+19.0,254855,[FIX] stock: set delivery address by resupplying a warehouse from an other one,2026-03-19,closed,https://github.com/odoo/odoo/pull/254855
+19.0,251032,[FIX] stock: avoid demo lot data in lot search test,2026-02-26,closed,https://github.com/odoo/odoo/pull/251032
+19.0,245245,[FIX] stock: prevent error when setting inventory quantity to 0,2026-01-22,closed,https://github.com/odoo/odoo/pull/245245
+19.0,247227,[FIX] stock: include product in package for shipping weight,2026-02-04,closed,https://github.com/odoo/odoo/pull/247227
+19.0,252006,[FIX] stock: prevent random failure in test_set_inventory_quant_to_zero,2026-03-04,closed,https://github.com/odoo/odoo/pull/252006
+19.0,249708,[FIX] stock: make putaway strategy default only to child locations,2026-02-20,closed,https://github.com/odoo/odoo/pull/249708
+19.0,248884,[FIX] stock: prevent traceback when generating serial/lot numbers,2026-02-16,closed,https://github.com/odoo/odoo/pull/248884
+19.0,240096,[FIX] stock: better QOL on orderpoints,2025-12-15,closed,https://github.com/odoo/odoo/pull/240096
+19.0,248695,[FIX] stock: hide Lots/Serial numbers creation from contacts,2026-02-13,closed,https://github.com/odoo/odoo/pull/248695
+19.0,246125,[FIX] stock: consider MO for daily demand in forecasting,2026-01-28,closed,https://github.com/odoo/odoo/pull/246125
+19.0,244427,[FIX] stock: prevent duplicates of GS1 serial/lot numbers,2026-01-19,closed,https://github.com/odoo/odoo/pull/244427
+19.0,248247,[FIX] stock: prevent invisible serial number when assigning generic stock,2026-02-11,closed,https://github.com/odoo/odoo/pull/248247
+19.0,241762,[FIX] stock: ensure each package start on new page in packages report,2025-12-31,closed,https://github.com/odoo/odoo/pull/241762
+19.0,248881,[FIX] stock: do not set current user on quant when setting qty to zero,2026-02-16,closed,https://github.com/odoo/odoo/pull/248881
+19.0,245852,[FIX] stock: prevent crash in forecast report with archived variants,2026-01-27,closed,https://github.com/odoo/odoo/pull/245852
+19.0,245547,[FIX] stock: update the placeholder for warehouse_ids,2026-01-23,closed,https://github.com/odoo/odoo/pull/245547
+19.0,243561,[FIX] stock: fix error when product is not added in delivery operations,2026-01-13,closed,https://github.com/odoo/odoo/pull/243561
+19.0,245576,[FIX] stock: allow Studio fields in stock.quant,2026-01-23,closed,https://github.com/odoo/odoo/pull/245576
+19.0,246611,[FIX] stock: make product description editable in non-draft picks,2026-01-30,closed,https://github.com/odoo/odoo/pull/246611
+19.0,244849,[FIX] stock: force page break on picking report,2026-01-20,closed,https://github.com/odoo/odoo/pull/244849
+19.0,245238,[FIX] stock: Add 'view' button to package history list,2026-01-22,closed,https://github.com/odoo/odoo/pull/245238
+19.0,242166,[FIX] stock: fix move lines order on delivery slips,2026-01-06,closed,https://github.com/odoo/odoo/pull/242166
+19.0,239086,[FIX] stock: use deadline date for replenishments,2025-12-08,closed,https://github.com/odoo/odoo/pull/239086
+19.0,245914,[FIX] stock: ensure write access to sequence of product's lot numbers,2026-01-27,closed,https://github.com/odoo/odoo/pull/245914
+19.0,245764,[FIX] stock: push to location_final_id when it is a sublocation,2026-01-26,closed,https://github.com/odoo/odoo/pull/245764
+19.0,242651,[FIX] stock: put in pack from SML view,2026-01-07,closed,https://github.com/odoo/odoo/pull/242651
+19.0,228543,[FIX] stock: Correct forecasted quantity with expiration date,2025-09-25,closed,https://github.com/odoo/odoo/pull/228543
+19.0,241738,[FIX] stock: break move_dest_ids link upon cancellation,2025-12-31,closed,https://github.com/odoo/odoo/pull/241738
+19.0,239357,[FIX] stock: make test deterministic,2025-12-09,closed,https://github.com/odoo/odoo/pull/239357
+19.0,241179,[FIX] stock: correct filter behavior for stock picking,2025-12-23,closed,https://github.com/odoo/odoo/pull/241179
+19.0,230474,[FIX] stock: allow barcode assignment on packaging in a single step,2025-10-08,closed,https://github.com/odoo/odoo/pull/230474
+19.0,239119,[FIX] stock: compute container package company_id,2025-12-08,closed,https://github.com/odoo/odoo/pull/239119
+19.0,232579,[FIX] stock: avoid repeating source origin on picking,2025-10-21,closed,https://github.com/odoo/odoo/pull/232579
+19.0,239232,[FIX] stock: add hook for barcode/rental override,2025-12-09,closed,https://github.com/odoo/odoo/pull/239232
+19.0,238228,[FIX] stock: html_sanitize to error messages,2025-12-01,closed,https://github.com/odoo/odoo/pull/238228
+19.0,239403,[FIX] stock: Allow to install demo data outside US company,2025-12-10,closed,https://github.com/odoo/odoo/pull/239403
+19.0,238555,[FIX] stock: show lot location for multiple quants,2025-12-03,closed,https://github.com/odoo/odoo/pull/238555
+19.0,234590,[FIX] stock: improve query for many locations,2025-11-05,closed,https://github.com/odoo/odoo/pull/234590
+19.0,230685,[FIX] stock: fix 230199 PR test,2025-10-08,closed,https://github.com/odoo/odoo/pull/230685
+19.0,239550,[FIX] stock: prevent KeyError for packaging_qty_ordered in delivery slip,2025-12-10,closed,https://github.com/odoo/odoo/pull/239550
+19.0,239280,[FIX] stock: make sure package_m2o only changes its own dialog,2025-12-09,closed,https://github.com/odoo/odoo/pull/239280
+19.0,230374,[FIX] stock: move picked not being updated after package undone,2025-10-07,closed,https://github.com/odoo/odoo/pull/230374
+19.0,237055,[FIX] stock: correct ordered quantity for MTO backorders,2025-11-24,closed,https://github.com/odoo/odoo/pull/237055
+19.0,236340,[FIX] stock: handle zero qty in search,2025-11-18,closed,https://github.com/odoo/odoo/pull/236340
+19.0,234422,[FIX] stock: fix 229958 PR test,2025-11-04,closed,https://github.com/odoo/odoo/pull/234422
+19.0,234943,[FIX] stock: fix mo confirmation from bom overview,2025-11-07,closed,https://github.com/odoo/odoo/pull/234943
+19.0,234954,[FIX] stock: merge backordered qties on delivery slip,2025-11-07,closed,https://github.com/odoo/odoo/pull/234954
+19.0,235543,[FIX] stock: use edited lot_ids from picking form,2025-11-13,closed,https://github.com/odoo/odoo/pull/235543
+19.0,236446,[FIX] stock: make stock_action_field studio editable,2025-11-19,closed,https://github.com/odoo/odoo/pull/236446
+19.0,230344,[FIX] stock: reserve on quants at quantity increase,2025-10-07,closed,https://github.com/odoo/odoo/pull/230344
+19.0,236666,[FIX] stock: use more moves for orderpoint daily demand,2025-11-20,closed,https://github.com/odoo/odoo/pull/236666
+19.0,228837,[FIX] stock: even more fixes for pack in pack,2025-09-26,closed,https://github.com/odoo/odoo/pull/228837
+19.0,235148,[FIX] stock: recompute move state when splitting a picking,2025-11-10,closed,https://github.com/odoo/odoo/pull/235148
+19.0,234571,[FIX] stock: Quant balanced without serial number,2025-11-05,closed,https://github.com/odoo/odoo/pull/234571
+19.0,235885,[FIX] stock: display correct packaging unit on delivery slip,2025-11-14,closed,https://github.com/odoo/odoo/pull/235885
+19.0,234415,[FIX] stock: apply putaway rules when different uom on move,2025-11-04,closed,https://github.com/odoo/odoo/pull/234415
+19.0,236816,[FIX] stock: base forecast on qty_done rather than demand for done moves,2025-11-20,closed,https://github.com/odoo/odoo/pull/236816
+19.0,228434,[FIX] stock: fix to stock past quantities calc,2025-09-24,closed,https://github.com/odoo/odoo/pull/228434
+19.0,236166,[FIX] stock: prevent error when location is unset in stock quant form view,2025-11-17,closed,https://github.com/odoo/odoo/pull/236166
+19.0,230199,[FIX] stock: fix unreserve for 2-step delivery,2025-10-06,closed,https://github.com/odoo/odoo/pull/230199
+19.0,233231,[FIX] stock: Prevent global route duplicates on warehouse creation,2025-10-27,closed,https://github.com/odoo/odoo/pull/233231
+19.0,231689,[FIX] stock: Quant balanced without serial number,2025-10-15,closed,https://github.com/odoo/odoo/pull/231689
+19.0,232101,[FIX] stock: sort by location in picking operations,2025-10-17,closed,https://github.com/odoo/odoo/pull/232101
+19.0,232040,[FIX] stock: prevent error when horizon days field is empty,2025-10-17,closed,https://github.com/odoo/odoo/pull/232040
+19.0,227689,[FIX] stock: Fix quants selection,2025-09-17,closed,https://github.com/odoo/odoo/pull/227689
+19.0,226095,[FIX] stock: Fix quants selection,2025-09-09,closed,https://github.com/odoo/odoo/pull/226095
+19.0,227437,[FIX] stock: fix forecast merge lines,2025-09-16,closed,https://github.com/odoo/odoo/pull/227437
+19.0,230096,[FIX] stock: wrong unreserve on reception report,2025-10-06,closed,https://github.com/odoo/odoo/pull/230096
+19.0,228857,[FIX] stock : show warning when warehouse doesn't exists,2025-09-26,closed,https://github.com/odoo/odoo/pull/228857
+19.0,230246,[FIX] stock: use reordering rule multiple no rounding error,2025-10-07,closed,https://github.com/odoo/odoo/pull/230246
+19.0,226237,[FIX] stock: post-freeze orderpoint fixes,2025-09-10,closed,https://github.com/odoo/odoo/pull/226237
+19.0,228494,[FIX] stock: add index on company_id,2025-09-24,closed,https://github.com/odoo/odoo/pull/228494
+19.0,229192,[FIX] stock: prevent error when clicking ‘View Diagram’,2025-09-30,closed,https://github.com/odoo/odoo/pull/229192
+19.0,226043,[FIX] stock: more fixes for pack in pack,2025-09-09,closed,https://github.com/odoo/odoo/pull/226043
+19.0,226536,[FIX] stock: fix test_stock_route_diagram_report to run in single-app,2025-09-11,closed,https://github.com/odoo/odoo/pull/226536
+19.0,229943,[FIX] stock: correct location domain for quantities computations in strict mode,2025-10-03,closed,https://github.com/odoo/odoo/pull/229943
+19.0,228603,[FIX] stock: avoid traceback when no package was set,2025-09-25,closed,https://github.com/odoo/odoo/pull/228603
+19.0,229103,[FIX] stock: raise a user error at empty picking validation,2025-09-29,closed,https://github.com/odoo/odoo/pull/229103
+19.0,226310,[FIX] stock: set quant to 0 via action,2025-09-10,closed,https://github.com/odoo/odoo/pull/226310
+19.0,226832,[FIX] stock: correct text button in phone view,2025-09-12,closed,https://github.com/odoo/odoo/pull/226832
+19.0,227348,[FIX] stock: correctly display description when using product name,2025-09-15,closed,https://github.com/odoo/odoo/pull/227348
+19.0,227640,[FIX] stock: hide the 'Move a Pack' button when packages are disabled,2025-09-17,closed,https://github.com/odoo/odoo/pull/227640
